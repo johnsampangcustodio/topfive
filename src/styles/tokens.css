@@ -1,0 +1,62 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b0d12;
+  --surface: rgba(255, 255, 255, .05);
+  --surface-strong: rgba(255, 255, 255, .08);
+  --border: rgba(255, 255, 255, .10);
+  --text: #eceef3;
+  --text-muted: #9aa1b2;
+  --accent: #8b8cff;
+  --done: #5eead4;
+  --moved: #f5b461;
+  --dropped: #f0788a;
+  --on-accent: #0b0d12;
+  --accent-button: #a1a2ff;
+  --shell: #10121a;
+  --solid: #1a1c25;
+  --highlight: rgba(255, 255, 255, .06);
+  --control-border: #686e83;
+  --heat-base: #252934;
+  --heat-1: 24%;
+  --heat-2: 47%;
+  --heat-3: 71%;
+  --heat-4: 96%;
+  --sans: 'Geist Variable', sans-serif;
+  --mono: 'Geist Mono Variable', monospace;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --bg: #f4f5f8;
+    --surface: rgba(255, 255, 255, .72);
+    --surface-strong: rgba(255, 255, 255, .9);
+    --border: rgba(15, 18, 30, .10);
+    --text: #14161c;
+    --text-muted: #5a6072;
+    --accent: #4f50e6;
+    --done: #0b7a6d;
+    --moved: #9a5b00;
+    --dropped: #b3264a;
+    --on-accent: #fff;
+    --accent-button: #4f50e6;
+    --shell: #f9f9fc;
+    --solid: #fdfdfe;
+    --highlight: rgba(255, 255, 255, .8);
+    --control-border: #818698;
+    --heat-base: #e7e8f0;
+    --heat-1: 23%;
+    --heat-2: 47%;
+    --heat-3: 72%;
+    --heat-4: 99%;
+  }
+}
+
+@theme inline {
+  --font-sans: var(--sans);
+  --font-mono: var(--mono);
+  --color-app: var(--bg);
+  --color-ink: var(--text);
+  --color-accent: var(--accent);
+  --color-muted: var(--text-muted);
+}
